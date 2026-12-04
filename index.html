@@ -1,19 +1,26 @@
 <!doctype html>
 <html lang="en">
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#ffffff" />
-    <style>      
-      noscript {
-        display: inline-flex;
-      }
-    </style>
-        <iframe
-          src="https://ghbtns.com/github-btn.html?user=sourcedomain&amp;repo=starbutton&amp;type=star&amp;count=true"
-          title="Star"
-          width="68"
-          height="30"
-          loading="lazy"
-          referrerpolicy="no-referrer"
-        ></iframe>
+ <style>
+   -font: sf-pro;
+  .column {
+   width: 16px;
+   height: 12px;
+   border: 1px;
+  }
+  .button {
+   width: 16px;
+   height: 12px;
+  }
+  .t {
+   size: 6px;
+   weight: 200px;
+  }
+ </style>
+ <column>
+  <button onclick=sort>Star</button>
+  <t sort>Could not</t>
+ </column>
+ <script>
+  async sort = 'new' , 'uncommon' , 'crowded' , 'popular'
+ </script>
 </html>
