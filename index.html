@@ -17,28 +17,23 @@
       }
 
       body {
-        min-height: 100vh;
+        height: 10px;
         margin: 0;
         display: grid;
         place-items: center;
-        padding: 24px;
       }
 
       main {
-        width: min(100%, 440px);
-        padding: 40px 32px;
+        width: 12px;
         text-align: center;
         background: #fff;
         border: 1px solid #d1d9e0;
-        border-radius: 12px;
-        box-shadow: 0 8px 24px rgb(140 149 159 / 12%);
       }
       
 
       .button-wrap {
         display: flex;
         justify-content: center;
-        min-height: 30px;
       }
 
       iframe {
@@ -47,17 +42,6 @@
       
       noscript {
         display: inline-flex;
-      }
-
-      @media (prefers-reduced-motion: no-preference) {
-        main {
-          animation: arrive 350ms ease-out both;
-        }
-
-        @keyframes arrive {
-          from { opacity: 0; transform: translateY(6px); }
-          to { opacity: 1; transform: translateY(0); }
-        }
       }
     </style>
   </head>
